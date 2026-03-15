@@ -1,0 +1,15 @@
+*.class
+bin/
+*.jar
+*.war
+*.ear
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.iml
+*.iws
+out/
+target/
+build/
+
